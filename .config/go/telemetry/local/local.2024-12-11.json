@@ -1,0 +1,29 @@
+{
+ "Week": "2024-12-11",
+ "LastWeek": "",
+ "X": 0.32305989422762527,
+ "Programs": [
+  {
+   "Program": "golang.org/x/tools/gopls",
+   "Version": "v0.16.2",
+   "GoVersion": "go1.22.4",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "gopls/client:neovim": 4,
+    "gopls/completion/latency:\u003c100ms": 1,
+    "gopls/completion/latency:\u003c10ms": 59,
+    "gopls/completion/latency:\u003c200ms": 3,
+    "gopls/completion/latency:\u003c500ms": 1,
+    "gopls/completion/latency:\u003c50ms": 10,
+    "gopls/completion/len:0": 33,
+    "gopls/completion/len:\u003c=10": 41,
+    "gopls/completion/used:no": 53,
+    "gopls/gotoolchain:auto": 5,
+    "gopls/telemetryprompt/attempts:0": 4
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.0.0-0"
+}

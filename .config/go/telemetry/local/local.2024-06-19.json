@@ -1,0 +1,24 @@
+{
+ "Week": "2024-06-19",
+ "LastWeek": "",
+ "X": 0.647505159674524,
+ "Programs": [
+  {
+   "Program": "golang.org/x/tools/gopls",
+   "Version": "v0.15.3",
+   "GoVersion": "go1.22.3",
+   "GOOS": "linux",
+   "GOARCH": "amd64",
+   "Counters": {
+    "gopls/client:neovim": 9,
+    "gopls/completion/latency:\u003c100ms": 1,
+    "gopls/completion/latency:\u003c10ms": 521,
+    "gopls/completion/latency:\u003c1s": 1,
+    "gopls/completion/latency:\u003c50ms": 22,
+    "gopls/goversion:1.22": 6
+   },
+   "Stacks": {}
+  }
+ ],
+ "Config": "v0.24.0"
+}
